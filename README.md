@@ -6,6 +6,8 @@ An Excel workbook that tracks a funded project's approved budget against actual
 spend and commitments, reconciles cash to the bank, logs discrepancies for
 escalation, and produces a partner-ready financial report.
 
+![Transaction Report](Tracker-Project.png)
+
 ## Business Problem
 Project partners need accurate, timely reports showing what has been spent, what
 is committed, and what balance remains, with any overspend flagged early.
