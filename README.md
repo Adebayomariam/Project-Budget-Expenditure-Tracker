@@ -19,6 +19,8 @@ is committed, and what balance remains, with any overspend flagged early.
 - Discrepancy and escalation log
 - One-page partner report with charts
 
+  ![Partner Report](Tracker-Project-2.png)
+
 ## Sheets
 Budget | Transactions | Bank Rec | Discrepancy Log | Summary | Partner Report
 
